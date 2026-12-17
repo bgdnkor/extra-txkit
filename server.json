@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.bgdnkor/extra-txkit",
   "title": "Extra TxKit — Dual-Chain (Base + Solana) x402 Transaction Kit & Buyer Firewall",
-  "description": "x402 buyer firewall, EVM calldata/EIP-3009 builder & eth_call simulator, Solana SPL/tx preflight, x402 server doctor, and web-to-Markdown extractor paid in Base or Solana USDC.",
+  "description": "Dual-chain Base+Solana x402 firewall, EVM calldata/eth_call sim, Solana SPL preflight & web MD.",
   "version": "1.0.0",
   "websiteUrl": "https://extra-txkit.gangkor1991.workers.dev",
   "repository": {
