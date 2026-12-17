@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "extra-txkit",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    "SERVICE_ORIGIN": "https://extra-txkit.gangkor1991.workers.dev",
+    "BASE_PAY_TO": "0x222bFCd923CE1c9F5cbFb78D241DE361236d0726",
+    "BASE_USDC_ASSET": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "SOLANA_PAY_TO": "8ygUG3vGHATMpkiGZwVntXTNihpBT8errNh55kgkaKWn",
+    "SOLANA_USDC_ASSET": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "SOLANA_FEE_PAYER": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+    "FACILITATOR_PRIMARY": "https://facilitator.payai.network",
+    "FACILITATOR_FALLBACK": "https://facilitator.ultravioletadao.xyz",
+    "INDEX402_VERIFY_TOKEN": "993df418443aa9eb451ffde69a10d3c44a081e3a8772c8c880aef6616312db89"
+  }
+}
